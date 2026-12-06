@@ -1,3 +1,5 @@
+> **This repository has moved.** The case study now lives with the source code in [ywtzdev/taxi-platform](https://github.com/ywtzdev/taxi-platform/tree/main/case-studies/mingalarpar). This repo is archived.
+
 # Mingalarpar Taxi: Multi-Role Ride-Hailing App, Engineering Case Study
 
 > A ride-hailing platform live in production for customers, drivers and staff, with vehicle classes, an SOS channel, a coin rewards economy and automatic order recovery.
